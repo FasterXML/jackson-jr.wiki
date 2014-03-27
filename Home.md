@@ -1,1 +1,32 @@
-Welcome to the jackson-jr wiki!
+# Jackson jr
+
+## License
+
+Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+
+## Documentation
+
+### Javadocs
+
+* [[2.3.1 | http://FasterXML.github.com/jackson-jr/javadoc/2.3.1/]]
+
+## Artifacts
+
+Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
+
+* Group id: com.fasterxml.jackson.jr
+* Artifact id: jackson-jr-objects
+
+New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+
+Here are quick links to the central Maven repository for manual downloading:
+
+* 2.3.x: [[2.3.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.3.1/jackson-jr-objects-2.3.1.jar]]
+
+Snapshots are available from Sonatype Snapshot repository:
+
+    <snapshotRepository>
+      <id>sonatype-nexus-snapshots</id>
+      <name>Sonatype Nexus Snapshots</name>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </snapshotRepository>

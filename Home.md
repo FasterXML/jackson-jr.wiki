@@ -2,13 +2,14 @@
 
 ## License
 
-Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Project is licensed under [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.html)
 
 ## Documentation
 
 ### Javadocs
 
 * [[2.3.1 | http://FasterXML.github.com/jackson-jr/javadoc/2.3.1/]]
+* [[2.4.0 | http://FasterXML.github.com/jackson-jr/javadoc/2.4/]]
 
 ## Artifacts
 
@@ -21,7 +22,8 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 2.3.x: [[2.3.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.3.1/jackson-jr-objects-2.3.1.jar]]
+* [[2.3.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.3.1/jackson-jr-objects-2.3.1.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.3.1|bundle)
+* [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.4.0/jackson-jr-objects-2.4.0.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.4.0|bundle)
 
 Snapshots are available from Sonatype Snapshot repository:
 

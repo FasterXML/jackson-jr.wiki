@@ -43,13 +43,14 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 ## Reader features
 
 * `USE_BIG_DECIMAL_FOR_FLOATS` (default: false)
-    *
+    * When reading JSON Numbers, should {@link java.math.BigDecimal} be used for floating-point numbers; or should `java.lang.Double` be used. Trade-off is between accuracy -- only `java.math.BigDecimal` is guaranteed to store the EXACT decimal value parsed -- and performance (`java.lang.Double` is typically faster to parse).
 * `READ_JSON_ARRAYS_AS_JAVA_ARRAYS` (default: false)
-    *
+    * When reading JSON Arrays, should matching Java value be of type `Object[]` (true) or `java.util.List` (false)?
 * `READ_ONLY` (default: false)
-    *
+    * This feature can be enabled to reduce memory usage for use cases where resulting container objects (`java.util.Map`s and `java.util.Collection`s) do not need to mutable (that is, their contents can not changed). If set, reader is allowed to construct immutable (read-only) container objects; and specifically empty `java.util.Map`s and `java.util.Collection`s can be used to reduce number of objects allocated. In addition, sizes of non-empty containers can be trimmed to exact size.
+    * NOTE: enabling the feature will make attempts to modify Maps, Collections will fail with an exception.
 * `PRESERVE_FIELD_ORDERING` (default: true)
-    *
+    * This feature can be used to indicate that the reader should preserve order of the properties same as what input document has. Note that it is up to `com.fasterxml.jackson.jr.ob.impl.MapBuilder` to support this feature; custom implementations may ignore the setting.
 * `USE_DEFERRED_MAPS` (default: true)
     *
 * `USE_IS_SETTERS` (default: true)
@@ -62,6 +63,7 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 ## Other features
 
 * `HANDLE_JAVA_BEANS` (default: true)
-    *
+    * Feature that determines whether Bean types (Java objects with getters and setters that expose state to serialize) will be recognized and handled or not. When enabled, any types that are not recognized as standard JDK data structures, primitives or wrapper values will be introspected and handled as Java Beans (can be read/written as long as JSON matches properties discovered); when disabled, they may only be serialized (using `Object.toString()` method), and can not be deserialized.
 * `FORCE_REFLECTION_ACCESS` (default: true)
-    *
+    * Feature that determines whether access to {@link java.lang.reflect.Method}s and `java.lang.reflect.Constructor`s that are used with dynamically introspected Beans may be forced using ` java.lang.reflect.AccessibleObject.setAccessible()` or not.
+    * Note that disabling this setting will typically add overhead and slow down access.

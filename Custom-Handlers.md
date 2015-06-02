@@ -36,4 +36,30 @@ JSON j = JSON.std.with(myTreeCodec);
 
 ## Custom `JsonFactory`
 
-To change the underlying Streaming API implementation -- for example, to support non-JSON output, like [Smile](../../jackson-dataformat-smile)
+To change the underlying Streaming API implementation -- for example, to support non-JSON output, like [Smile](../../jackson-dataformat-smile), [CBOR](../../jackson-dataformat-cbor) or [YAML](../../jackson-dataformat-yaml), you can register alternate factory for `JSON`:
+
+```java
+JSON y = JSON.std.with(new YAMLFactory());
+```
+
+## Custom JSONReader
+
+While it is not possible to register custom deserializers, it is possible to wholesale replace the handler responsible for binding JSON as Objects: this is what `JSONReader` entity is for.
+You can do this by changing default instance used; custom instance has to be a sub-class with suitable overrides:
+
+```java
+JSON j = JSON.std.with(new MyJSONReader());
+```
+
+## Custom JSONReader
+
+While it is not possible to register custom serializers, it is possible to wholesale replace the handler responsible for writing Objects as JSON: this is what `JSONWriter` entity is for.
+You can do this by changing default instance used; custom instance has to be a sub-class with suitable overrides:
+
+```java
+JSON j = JSON.std.with(new MyJSONWriter());
+```
+
+
+
+

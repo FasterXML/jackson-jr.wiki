@@ -1,6 +1,7 @@
 # Jackson jr: Features
 
-Following is a list of `JSON.Feature` values available; these can be enabled/disabled by calls to `JSON`; result is a new `JSON` object and typical usage is by chaining calls like:
+The main configuration method of Jackson jr is used of simple on/off features.
+These features are defined as `JSON.feature`, and can be enabled/disabled by calls to `JSON`; result is a new `JSON` object and typical usage is by chaining calls like:
 
 ```java
 byte[] bytes = JSON.std
@@ -19,8 +20,6 @@ byte[] bytes = configuredJson.asBytes(bean);
 ```
 
 Note that cost of creating new `JSON` instances is marginal. Also worth noting is that `JSON` instances are fully immutable, so `with()` and `without()` calls never change state of existing instances but create new instances. This means that `JSON` is fully and completely thread-safe, and usage never needs to be synchronized.
-
-```TODO```: write descriptions !!!
 
 ## Writer features
 

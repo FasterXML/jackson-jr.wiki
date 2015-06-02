@@ -12,6 +12,10 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 * [[2.4 | http://FasterXML.github.com/jackson-jr/javadoc/2.4/]]
 * [[2.3 | http://FasterXML.github.com/jackson-jr/javadoc/2.3.1/]]
 
+### Other
+
+* [Configurable features]JSON Features]
+
 ## Artifacts
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.

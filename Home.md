@@ -14,7 +14,7 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Other
 
-* [Configurable features]JSON Features]
+* [Configurable features](JSON Features)
 
 ## Artifacts
 
@@ -27,9 +27,8 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* [[2.5.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.5.0/jackson-jr-objects-2.5.0.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.5.0|bundle)
-* [[2.4.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.4.4/jackson-jr-objects-2.4.4.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.4.4|bundle)
-* [[2.3.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.3.1/jackson-jr-objects-2.3.1.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.3.1|bundle)
+* [[2.5.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.5.3/jackson-jr-objects-2.5.3.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.5.0|bundle)
+* [[2.4.6 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.4.6/jackson-jr-objects-2.4.6.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.4.4|bundle)
 
 Snapshots are available from Sonatype Snapshot repository:
 

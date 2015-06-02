@@ -52,13 +52,14 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 * `PRESERVE_FIELD_ORDERING` (default: true)
     * This feature can be used to indicate that the reader should preserve order of the properties same as what input document has. Note that it is up to `com.fasterxml.jackson.jr.ob.impl.MapBuilder` to support this feature; custom implementations may ignore the setting.
 * `USE_DEFERRED_MAPS` (default: true)
-    *
-* `USE_IS_SETTERS` (default: true)
-    *
+    * This feature determines whether `java.util.Map` instances constructed use deferred materialization (as implemented by {@link DeferredMap}), in case user has not specified custom `java.util.Map` implementation.
+    * Enabling feature typically reduces initial value read time and moves overhead to actual access of contents (materialization occurs when first key or value access happens); this makes sense when only a subset of data is accessed. Conversely, when traversing full object hierarchy, it makes sense to disable this feature.
+* `USE_IS_GETTERS` (default: true)
+    *  Whether "is-getters" (like `public boolean isValuable()`) are detected for use or not. Note that in addition to naming, and lack of arguments, return value also has to be `boolean` or `java.lang.Boolean`.
 * `FAIL_ON_DUPLICATE_MAP_KEYS` (default: true)
-    *
+    * When encountering duplicate keys for JSON Objects, should an exception be thrown or not? If exception is not thrown, <b>the last</b> instance from input document will be used.
 * `FAIL_ON_UNKNOWN_BEAN_PROPERTY` (default: false)
-    *
+    * When encountering a JSON Object property name for which there is no matching Bean property, should an exception be thrown (true), or should JSON Property value be quietly skipped (false)?
 
 ## Other features
 

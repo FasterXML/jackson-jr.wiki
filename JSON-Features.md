@@ -48,29 +48,29 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 
 ## Reader features
 
-* `USE_BIG_DECIMAL_FOR_FLOATS` (default: false)
-    * When reading JSON Numbers, should `java.math.BigDecimal` be used for floating-point numbers; or should `java.lang.Double` be used. Trade-off is between accuracy -- only `java.math.BigDecimal` is guaranteed to store the EXACT decimal value parsed -- and performance (`java.lang.Double` is typically faster to parse).
+* `FAIL_ON_DUPLICATE_MAP_KEYS` (default: true)
+    * When encountering duplicate keys for JSON Objects, should an exception be thrown or not? If exception is not thrown, <b>the last</b> instance from input document will be used.
+* `FAIL_ON_UNKNOWN_BEAN_PROPERTY` (default: false)
+    * When encountering a JSON Object property name for which there is no matching Bean property, should an exception be thrown (true), or should JSON Property value be quietly skipped (false)?
+* `PRESERVE_FIELD_ORDERING` (default: true)
+    * This feature can be used to indicate that the reader should preserve order of the properties same as what input document has. Note that it is up to `com.fasterxml.jackson.jr.ob.impl.MapBuilder` to support this feature; custom implementations may ignore the setting.
 * `READ_JSON_ARRAYS_AS_JAVA_ARRAYS` (default: false)
     * When reading JSON Arrays, should matching Java value be of type `Object[]` (true) or `java.util.List` (false)?
 * `READ_ONLY` (default: false)
     * This feature can be enabled to reduce memory usage for use cases where resulting container objects (`java.util.Map`s and `java.util.Collection`s) do not need to mutable (that is, their contents can not changed). If set, reader is allowed to construct immutable (read-only) container objects; and specifically empty `java.util.Map`s and `java.util.Collection`s can be used to reduce number of objects allocated. In addition, sizes of non-empty containers can be trimmed to exact size.
     * NOTE: enabling the feature will make attempts to modify Maps, Collections will fail with an exception.
-* `PRESERVE_FIELD_ORDERING` (default: true)
-    * This feature can be used to indicate that the reader should preserve order of the properties same as what input document has. Note that it is up to `com.fasterxml.jackson.jr.ob.impl.MapBuilder` to support this feature; custom implementations may ignore the setting.
+* `USE_BIG_DECIMAL_FOR_FLOATS` (default: false)
+    * When reading JSON Numbers, should `java.math.BigDecimal` be used for floating-point numbers; or should `java.lang.Double` be used. Trade-off is between accuracy -- only `java.math.BigDecimal` is guaranteed to store the EXACT decimal value parsed -- and performance (`java.lang.Double` is typically faster to parse).
 * `USE_DEFERRED_MAPS` (default: true)
     * This feature determines whether `java.util.Map` instances constructed use deferred materialization (as implemented by {@link DeferredMap}), in case user has not specified custom `java.util.Map` implementation.
     * Enabling feature typically reduces initial value read time and moves overhead to actual access of contents (materialization occurs when first key or value access happens); this makes sense when only a subset of data is accessed. Conversely, when traversing full object hierarchy, it makes sense to disable this feature.
 * `USE_IS_GETTERS` (default: true)
     *  Whether "is-getters" (like `public boolean isValuable()`) are detected for use or not. Note that in addition to naming, and lack of arguments, return value also has to be `boolean` or `java.lang.Boolean`.
-* `FAIL_ON_DUPLICATE_MAP_KEYS` (default: true)
-    * When encountering duplicate keys for JSON Objects, should an exception be thrown or not? If exception is not thrown, <b>the last</b> instance from input document will be used.
-* `FAIL_ON_UNKNOWN_BEAN_PROPERTY` (default: false)
-    * When encountering a JSON Object property name for which there is no matching Bean property, should an exception be thrown (true), or should JSON Property value be quietly skipped (false)?
 
 ## Other features
 
-* `HANDLE_JAVA_BEANS` (default: true)
-    * Feature that determines whether Bean types (Java objects with getters and setters that expose state to serialize) will be recognized and handled or not. When enabled, any types that are not recognized as standard JDK data structures, primitives or wrapper values will be introspected and handled as Java Beans (can be read/written as long as JSON matches properties discovered); when disabled, they may only be serialized (using `Object.toString()` method), and can not be deserialized.
 * `FORCE_REFLECTION_ACCESS` (default: true)
     * Feature that determines whether access to {@link java.lang.reflect.Method}s and `java.lang.reflect.Constructor`s that are used with dynamically introspected Beans may be forced using ` java.lang.reflect.AccessibleObject.setAccessible()` or not.
     * Note that disabling this setting will typically add overhead and slow down access.
+* `HANDLE_JAVA_BEANS` (default: true)
+    * Feature that determines whether Bean types (Java objects with getters and setters that expose state to serialize) will be recognized and handled or not. When enabled, any types that are not recognized as standard JDK data structures, primitives or wrapper values will be introspected and handled as Java Beans (can be read/written as long as JSON matches properties discovered); when disabled, they may only be serialized (using `Object.toString()` method), and can not be deserialized.

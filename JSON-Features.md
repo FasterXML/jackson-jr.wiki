@@ -23,6 +23,8 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 
 ## Writer features
 
+### Writer features: type-specific
+
 * `WRITE_DATES_AS_TIMESTAMP` (default: false) (since 2.7)
     * Feature that determines how `java.util.Calendar` and `java.util.Date` are serialized; if `false`, a textual representation is used; if `true`, 64-bit Java timestamp
 * `WRITE_ENUMS_USING_INDEX` (default: false)
@@ -31,20 +33,23 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
     * Feature that defines what to do with `java.util.Map` entries and Java Bean properties that have `null` as value: if enabled, they will be written out normally; if disabled, such entries and properties will be ignored.
 * `WRITE_READONLY_BEAN_PROPERTIES` (default: true)
     *  Feature that determines whether "read-only" properties of Beans (properties that only have a getter but no matching setter) are to be included in Bean serialization or not; if disabled,only properties have have both setter and getter are serialized. Note that feature is only used if `Feature.HANDLE_JAVA_BEANS` is also enabled.
-* `PRETTY_PRINT_OUTPUT` (default: false)
-    * Feature that can be enabled to use "pretty-printing", basic indentation to make resulting JSON easier to read by humans by adding white space such as line feeds and indentation.
-    * NOTE: details of pretty-printing are handled by underlying `JsonGenerator`
-* `FLUSH_AFTER_WRITE_VALUE` (default: true)
-    * Feature that determines whether `JsonGenerator.flush()` is called after `write()` method that takes JsonGenerator as an argument completes (that is, does NOT affect methods that use other destinations).
-    * Flushing usually makes sense; but there are cases where flushing should not be forced: for example when underlying stream is compressing and `flush()` causes compression state to be flushed (which occurs with some compression codecs).
+
+### Writer features: other
+
 * `FAIL_ON_UNKNOWN_TYPE_WRITE` (default: false)
     * Feature that determines what happens when we encounter a value of unrecognized type for which we do not have a standard handler: if enabled, will throw a `JSONObjectException`; if disabled simply calls `Object.toString()` and uses that JSON String as serialization.
     * NOTE: if `HANDLE_JAVA_BEANS` is enabled, this setting typically has no effect, since otherwise unknown types are recognized as Bean types and handled appropriately.
+* `FLUSH_AFTER_WRITE_VALUE` (default: true)
+    * Feature that determines whether `JsonGenerator.flush()` is called after `write()` method that takes JsonGenerator as an argument completes (that is, does NOT affect methods that use other destinations).
+    * Flushing usually makes sense; but there are cases where flushing should not be forced: for example when underlying stream is compressing and `flush()` causes compression state to be flushed (which occurs with some compression codecs).
+* `PRETTY_PRINT_OUTPUT` (default: false)
+    * Feature that can be enabled to use "pretty-printing", basic indentation to make resulting JSON easier to read by humans by adding white space such as line feeds and indentation.
+    * NOTE: details of pretty-printing are handled by underlying `JsonGenerator`
 
 ## Reader features
 
 * `USE_BIG_DECIMAL_FOR_FLOATS` (default: false)
-    * When reading JSON Numbers, should {@link java.math.BigDecimal} be used for floating-point numbers; or should `java.lang.Double` be used. Trade-off is between accuracy -- only `java.math.BigDecimal` is guaranteed to store the EXACT decimal value parsed -- and performance (`java.lang.Double` is typically faster to parse).
+    * When reading JSON Numbers, should `java.math.BigDecimal` be used for floating-point numbers; or should `java.lang.Double` be used. Trade-off is between accuracy -- only `java.math.BigDecimal` is guaranteed to store the EXACT decimal value parsed -- and performance (`java.lang.Double` is typically faster to parse).
 * `READ_JSON_ARRAYS_AS_JAVA_ARRAYS` (default: false)
     * When reading JSON Arrays, should matching Java value be of type `Object[]` (true) or `java.util.List` (false)?
 * `READ_ONLY` (default: false)

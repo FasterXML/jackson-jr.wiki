@@ -23,12 +23,14 @@ Note that cost of creating new `JSON` instances is marginal. Also worth noting i
 
 ## Writer features
 
+* `WRITE_DATES_AS_TIMESTAMP` (default: false) (since 2.7)
+    * Feature that determines how `java.util.Calendar` and `java.util.Date` are serialized; if `false`, a textual representation is used; if `true`, 64-bit Java timestamp
+* `WRITE_ENUMS_USING_INDEX` (default: false)
+    * Feature that determines whether `Enum` values are written using numeric index (`true`), or String representation from calling `Enum.toString()` (`false`)
 * `WRITE_NULL_PROPERTIES` (default: false)
     * Feature that defines what to do with `java.util.Map` entries and Java Bean properties that have `null` as value: if enabled, they will be written out normally; if disabled, such entries and properties will be ignored.
 * `WRITE_READONLY_BEAN_PROPERTIES` (default: true)
     *  Feature that determines whether "read-only" properties of Beans (properties that only have a getter but no matching setter) are to be included in Bean serialization or not; if disabled,only properties have have both setter and getter are serialized. Note that feature is only used if `Feature.HANDLE_JAVA_BEANS` is also enabled.
-* `WRITE_ENUMS_USING_INDEX` (default: false)
-    * Feature that determines whether `Enum` values are written using numeric index (`true`), or String representation from calling `Enum.toString()` (`false`)
 * `PRETTY_PRINT_OUTPUT` (default: false)
     * Feature that can be enabled to use "pretty-printing", basic indentation to make resulting JSON easier to read by humans by adding white space such as line feeds and indentation.
     * NOTE: details of pretty-printing are handled by underlying `JsonGenerator`

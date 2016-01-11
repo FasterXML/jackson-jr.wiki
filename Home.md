@@ -8,6 +8,8 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Javadocs
 
+* [[2.7 | http://FasterXML.github.com/jackson-jr/javadoc/2.7/]]
+* [[2.6 | http://FasterXML.github.com/jackson-jr/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-jr/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-jr/javadoc/2.4/]]
 * [[2.3 | http://FasterXML.github.com/jackson-jr/javadoc/2.3.1/]]
@@ -22,14 +24,22 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
 * Group id: com.fasterxml.jackson.jr
-* Artifact id: jackson-jr-objects
+* Artifact ids:
+    * `jackson-jr-objects` (Basic databinding)
+    * `jackson-jr-retrofit2` (Retrofit 2 Adapters)
+    * `jackson-jr-stree` (Simple, read-only Tree Model)
+
 
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.7
+    * Latest patch version: 2.7.0, released 10-Jan-2016
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.7.0/jackson-jr-objects-2.7.0.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.7.0/jackson-jr-retrofit2-2.7.0.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.7.0/jackson-jr-stree-2.7.0.jar)
 * [[2.5.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.5.3/jackson-jr-objects-2.5.3.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.5.0|bundle)
-* [[2.4.6 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.4.6/jackson-jr-objects-2.4.6.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.4.4|bundle)
 
 Snapshots are available from Sonatype Snapshot repository:
 

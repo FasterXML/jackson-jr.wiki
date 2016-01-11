@@ -9,10 +9,10 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 ### Javadocs
 
 * 2.7
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects-2.7/]]
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2-2.7/]]
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree-2.7/]]
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all-2.7/]]
+    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects-2.7/)
+    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2-2.7/)
+    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree-2.7/)
+    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all-2.7/)
 * [[2.6 | http://FasterXML.github.com/jackson-jr/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-jr/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-jr/javadoc/2.4/]]

@@ -12,6 +12,7 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
     * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.8/)
     * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.8/)
     * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.8/)
+    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.8/) (ALL uber-jar)
 * 2.7
     * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects-2.7/)
     * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2-2.7/)
@@ -41,13 +42,18 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.8
+    * Latest patch version: 2.8.5, released 14-Nov-2016
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.8.5/jackson-jr-objects-2.8.5.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.8.5/jackson-jr-retrofit2-2.8.5.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.8.5/jackson-jr-stree-2.8.5.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.8.5/jackson-jr-all-2.8.5.jar)
 * 2.7
-    * Latest patch version: 2.7.0, released 10-Jan-2016
-    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.7.0/jackson-jr-objects-2.7.0.jar)
-    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.7.0/jackson-jr-retrofit2-2.7.0.jar)
-    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.7.0/jackson-jr-stree-2.7.0.jar)
-    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.7.0/jackson-jr-all-2.7.0.jar)
-* [[2.5.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.5.3/jackson-jr-objects-2.5.3.jar]]; [Artifact details](http://search.maven.org/#artifactdetails|com.fasterxml.jackson.jr|jackson-jr-objects|2.5.0|bundle)
+    * Latest patch version: 2.7.8, released 26-Sep-2016
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.7.8/jackson-jr-objects-2.7.8.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.7.8/jackson-jr-retrofit2-2.7.8.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.7.8/jackson-jr-stree-2.7.8.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.7.8/jackson-jr-all-2.7.8.jar)
 
 Snapshots are available from Sonatype Snapshot repository:
 

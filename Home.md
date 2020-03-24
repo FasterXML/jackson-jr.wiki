@@ -31,8 +31,8 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Other
 
-* [Configurable features](JSON Features)
-* [Custom handlers](Custom Handlers)
+* [Configurable features](JSON-Features)
+* [Custom handlers](Custom-Handlers)
 
 ## Artifacts
 

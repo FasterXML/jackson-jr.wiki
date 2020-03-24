@@ -8,6 +8,7 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Javadocs
 
+* 2.11 (to be added once released)
 * 2.10
     * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.10/)
     * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.10/)
@@ -24,9 +25,9 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
     * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.8/)
     * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.8/)
 * 2.7
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects-2.7/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2-2.7/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree-2.7/)
+    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.7)
+    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.7)
+    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.7)
 
 ### Other
 
@@ -44,7 +45,7 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
     * `jackson-jr-stree` (Simple, read-only Tree Model)
     * `jackson-jr-all` (Uber-jar that contains all individual jars as well as repackaged `jackson-core` dependency)
 
-New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](http://repo1.maven.org/).
 
 Here are quick links to the central Maven repository for manual downloading:
 

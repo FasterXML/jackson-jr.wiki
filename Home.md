@@ -8,6 +8,12 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Javadocs
 
+* 2.12
+    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.12/)
+    * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.12/)
+    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.12/)
+    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.12/)
+    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.12/)
 * 2.11
     * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.11/)
     * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.11/) (NEW!)
@@ -48,19 +54,27 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
     * `jackson-jr-objects` (Basic databinding)
     * `jackson-jr-retrofit2` (Retrofit 2 Adapters)
     * `jackson-jr-stree` (Simple, read-only Tree Model)
+    * `jackson-jr-annotation-support` (Support for some of Jackson 2 annotations) (added in 2.11)
     * `jackson-jr-all` (Uber-jar that contains all individual jars as well as repackaged `jackson-core` dependency)
 
 New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](http://repo1.maven.org/).
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.12
+    * Latest patch version: 2.12.0, released 29-Nov-2020
+    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.12.0/jackson-jr-annotation-support-2.12.0.jar)
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.12.0/jackson-jr-objects-2.12.0.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.12.0/jackson-jr-retrofit2-2.12.0.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.12.0/jackson-jr-stree-2.12.0.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.12.0jackson-jr-all-2.12.0.jar)
 * 2.11
-    * Latest patch version: 2.11.0, released 26-Apr-2020
-    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.11.0/jackson-jr-annotation-support-2.11.0.jar) (NEW!)
-    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.11.0/jackson-jr-objects-2.11.0.jar)
-    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.11.0/jackson-jr-retrofit2-2.11.0.jar)
-    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.11.0/jackson-jr-stree-2.11.0.jar)
-    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.11.0/jackson-jr-all-2.11.0.jar)
+    * Latest patch version: 2.11.3, released 02-Oct-2020
+    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.11.3/jackson-jr-annotation-support-2.11.3.jar) (NEW!)
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.11.3/jackson-jr-objects-2.11.3.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.11.3/jackson-jr-retrofit2-2.11.3.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.11.3/jackson-jr-stree-2.11.3.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.11.3/jackson-jr-all-2.11.3.jar)
 * 2.10
     * Latest patch version: 2.10.3, released 03-Mar-2020
     * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.10.3/jackson-jr-objects-2.10.3.jar)

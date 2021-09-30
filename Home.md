@@ -63,11 +63,18 @@ New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.13
+    * Latest patch version: 2.13.0, released 30-Sep-2021
+    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.13.0/jackson-jr-annotation-support-2.13.0.jar)
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.13.0/jackson-jr-objects-2.13.0.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.13.0/jackson-jr-retrofit2-2.13.0.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.13.0/jackson-jr-stree-2.13.0.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.13.0/jackson-jr-all-2.13.0.jar)
 * 2.12
     * Latest patch version: 2.12.5, released 27-Aug-2021
     * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.12.5/jackson-jr-annotation-support-2.12.5.jar)
     * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.12.5/jackson-jr-objects-2.12.5.jar)
-    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.12.50/jackson-jr-retrofit2-2.12.5.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.12.5/jackson-jr-retrofit2-2.12.5.jar)
     * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.12.5/jackson-jr-stree-2.12.5.jar)
     * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.12.5/jackson-jr-all-2.12.5.jar)
 * 2.11

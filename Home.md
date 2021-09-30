@@ -8,6 +8,12 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Javadocs
 
+* 2.13
+    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.13/)
+    * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.13/)
+    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.13/)
+    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.132/)
+    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.13/)
 * 2.12
     * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.12/)
     * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.12/)
@@ -35,10 +41,6 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
     * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.8/)
     * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.8/)
     * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.8/)
-* 2.7
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.7)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.7)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.7)
 
 ### Other
 

@@ -15,32 +15,32 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
     * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.132/)
     * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.13/)
 * 2.12
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.12/)
-    * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.12/)
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.12/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.12/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.12/)
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.12/)
+    * [jr-annotation-support](http://FasterXML.github.io/jackson-jr/javadoc/jr-annotation-support/2.12/)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.12/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.12/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.12/)
 * 2.11
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.11/)
-    * [jr-annotation-support](http://FasterXML.github.com/jackson-jr/javadoc/jr-annotation-support/2.11/) (NEW!)
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.11/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.11/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.11/)
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.11/)
+    * [jr-annotation-support](http://FasterXML.github.io/jackson-jr/javadoc/jr-annotation-support/2.11/) (NEW!)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.11/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.11/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.11/)
 * 2.10
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.10/)
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.10/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.10/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.10/)
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.10/)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.10/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.10/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.10/)
 * 2.9
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.9/)
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.9/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.9/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.9/)
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.9/)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.9/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.9/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.9/)
 * 2.8
-    * [jr-all](http://FasterXML.github.com/jackson-jr/javadoc/jr-all/2.8/)
-    * [jr-objects](http://FasterXML.github.com/jackson-jr/javadoc/jr-objects/2.8/)
-    * [jr-retrofit2](http://FasterXML.github.com/jackson-jr/javadoc/jr-retrofit2/2.8/)
-    * [jr-stree](http://FasterXML.github.com/jackson-jr/javadoc/jr-stree/2.8/)
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.8/)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.8/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.8/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.8/)
 
 ### Other
 
@@ -64,12 +64,12 @@ New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/
 Here are quick links to the central Maven repository for manual downloading:
 
 * 2.12
-    * Latest patch version: 2.12.0, released 29-Nov-2020
-    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.12.0/jackson-jr-annotation-support-2.12.0.jar)
-    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.12.0/jackson-jr-objects-2.12.0.jar)
-    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.12.0/jackson-jr-retrofit2-2.12.0.jar)
-    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.12.0/jackson-jr-stree-2.12.0.jar)
-    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.12.0jackson-jr-all-2.12.0.jar)
+    * Latest patch version: 2.12.5, released 27-Aug-2021
+    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.12.5/jackson-jr-annotation-support-2.12.5.jar)
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.12.5/jackson-jr-objects-2.12.5.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.12.50/jackson-jr-retrofit2-2.12.5.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.12.5/jackson-jr-stree-2.12.5.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.12.5/jackson-jr-all-2.12.5.jar)
 * 2.11
     * Latest patch version: 2.11.3, released 02-Oct-2020
     * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.11.3/jackson-jr-annotation-support-2.11.3.jar) (NEW!)
@@ -83,12 +83,6 @@ Here are quick links to the central Maven repository for manual downloading:
     * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.10.3/jackson-jr-retrofit2-2.10.3.jar)
     * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.10.3/jackson-jr-stree-2.10.3.jar)
     * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.10.3/jackson-jr-all-2.10.3.jar)
-* 2.9
-    * Latest patch version: 2.9.10, released September 2019
-    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.9.10/jackson-jr-objects-2.9.10.jar)
-    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.9.10/jackson-jr-retrofit2-2.9.10.jar)
-    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.9.10/jackson-jr-stree-2.9.10.jar)
-    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.9.10/jackson-jr-all-2.9.10.jar)
 
 Snapshots are available from Sonatype Snapshot repository:
 

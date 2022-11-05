@@ -8,11 +8,17 @@ Project is licensed under [Apache License, Version 2.0](https://www.apache.org/l
 
 ### Javadocs
 
+* 2.14
+    * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.14/)
+    * [jr-annotation-support](http://FasterXML.github.io/jackson-jr/javadoc/jr-annotation-support/2.14/)
+    * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.14/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.14/)
+    * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.14/)
 * 2.13
     * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.13/)
     * [jr-annotation-support](http://FasterXML.github.io/jackson-jr/javadoc/jr-annotation-support/2.13/)
     * [jr-objects](http://FasterXML.github.io/jackson-jr/javadoc/jr-objects/2.13/)
-    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.132/)
+    * [jr-retrofit2](http://FasterXML.github.io/jackson-jr/javadoc/jr-retrofit2/2.13/)
     * [jr-stree](http://FasterXML.github.io/jackson-jr/javadoc/jr-stree/2.13/)
 * 2.12
     * [jr-all](http://FasterXML.github.io/jackson-jr/javadoc/jr-all/2.12/)
@@ -63,13 +69,20 @@ New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 2.13
-    * Latest patch version: 2.13.0, released 30-Sep-2021
+* 2.14
+    * Latest patch version: 2.14.0, released 05-Nov-2022
     * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.13.0/jackson-jr-annotation-support-2.13.0.jar)
     * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.13.0/jackson-jr-objects-2.13.0.jar)
     * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.13.0/jackson-jr-retrofit2-2.13.0.jar)
     * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.13.0/jackson-jr-stree-2.13.0.jar)
     * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.13.0/jackson-jr-all-2.13.0.jar)
+* 2.13
+    * Latest patch version: 2.13.4, released September 2022
+    * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.13.4/jackson-jr-annotation-support-2.13.4.jar)
+    * [jr-objects](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.13.4/jackson-jr-objects-2.13.4.jar)
+    * [jr-retrofit2](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.13.4/jackson-jr-retrofit2-2.13.4.jar)
+    * [jr-stree](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.13.4/jackson-jr-stree-2.13.4.jar)
+    * [jr-all](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.13.4/jackson-jr-all-2.13.4.jar)
 * 2.12
     * Latest patch version: 2.12.5, released 27-Aug-2021
     * [jr-annotation-support](http://repo1.maven.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.12.5/jackson-jr-annotation-support-2.12.5.jar)
